@@ -1,0 +1,12 @@
+# Allowlist: ignore everything, then un-ignore only the files the site needs.
+# Keeps local-only files out of the repo: editor/agent settings (.claude/), .env files and any credentials.
+*
+
+!.gitignore
+!.nojekyll
+!README.md
+!index.html
+!music.mp3
+!preview.jpg
+!tools/
+!tools/preview-card.html
